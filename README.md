@@ -8,7 +8,7 @@ Před spuštěním projdeš sedm otázek: cíl na 90 dní, důvod, proč to doko
 
 Pak máš pět obrazovek:
 
-- **Dnes** — svítící prstenec s postupem a 90 ryskami po obvodu, jedna za každý den výzvy: rozsvícené jsou splněné, tlumené zbývající, červené zmeškané. Uprostřed je počet splněných dní, nad ním štítek s číslem dne. Pod prstencem týdenní pás po–ne se stavem každého dne, velké tlačítko **Mám hotovo** (odškrtne všechny tři kroky najednou) a pod ním tři kroky k samostatnému odškrtnutí. O víkendu se místo tlačítka ukáže *Dnes je volno* a kroky se ztlumí. Vpravo nahoře je tlačítko, které vyvolá tvoje „proč".
+- **Dnes** — tenký prstenec s postupem, uprostřed počet splněných dní a nad ním číslo dne (o víkendu *VÍKEND*, po splnění *DEN X HOTOVÝ*). Pod ním týdenní pás po–ne s tečkou za každý den: plná splněno, červený obrys zmeškáno, prázdný obrys v plánu, čárka víkend. Ťuknutím na den ho odškrtneš. Pak tlačítko **Mám hotovo**, které odškrtne všechny tři kroky najednou, a pod ním tři kroky zvlášť. O víkendu je místo tlačítka *Dnes je volno* a kroky se ztlumí. Vpravo nahoře je tlačítko, které vyvolá tvoje „proč".
 - **Progres** — 90 bublinek ve třech měsíčních blocích. Ťuknutím den odškrtneš nebo odškrtnutí zrušíš. Budoucí dny jsou zamčené, víkendové bublinky jsou přeškrtnuté a nejdou odškrtnout.
 - **Vize** — všechny odpovědi z úvodu, stav plnění odměn a záloha dat. Cokoli se dá dodatečně přepsat.
 - **Nápady** — fronta vizí na další výzvy. Nápad přidáš z pole nahoře (nebo Enterem), odškrtnutý se přeškrtne a odsune dolů, smazání se ptá na potvrzení. Nápady přežijí uzavření výzvy, takže máš z čeho vybírat, až budeš zakládat další. Dostaneš se k nim i z úvodní obrazovky mezi výzvami.
@@ -84,4 +84,6 @@ Kreslí se vektorově v SVG (`icon-source/`) a rasterizuje přes Chromium, ne ja
 
 ## Vzhled
 
-Appka sdílí vizuální jazyk s gym appkou: černé pozadí, oranžový akcent, hlavní obrazovka postavená na svítícím prstenci s tmavým kotoučem uprostřed a číslem v přechodu z bílé do oranžové. Hlavní akce je velké tlačítko s oranžovým přesvitem, vedlejší volby jsou tmavé pilulky. Spodní lišta má jen ikony, bez popisků. Prstenec se při otevření obrazovky natočí a dokreslí.
+Černé pozadí, jeden oranžový akcent, ploché plochy bez přechodů a stínů. Hlavní obrazovka stojí na tenkém prstenci s číslem uprostřed, spodní lišta má jen ikony. Záměrně střídmé — nic nesvítí a nic se neleskne.
+
+Po dokončení celé výzvy přijde velká oslava: konfety prší přes celou obrazovku zhruba dvojnásobně dlouho a v dvojnásobném množství než u běžně splněného dne, přes ně velké *90 dní. Hotovo.* a odměna, kterou sis za to slíbil.
