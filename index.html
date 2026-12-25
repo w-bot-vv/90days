@@ -273,6 +273,129 @@ nav button.on{color:var(--accent)}
 @media (prefers-reduced-motion: reduce){
   *{transition:none !important;animation:none !important}
 }
+
+/* ================= hero (redesign ve stylu gym appky) ================= */
+.hhead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:2px 0 0}
+.hhead .ht{min-width:0}
+.hhead .hdate{font-size:21px;font-weight:700;letter-spacing:-.4px;line-height:1.15}
+.hhead .hsub{font-size:14px;color:var(--label-2);margin-top:3px}
+.hbtn{flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:var(--surface);
+  display:flex;align-items:center;justify-content:center;color:var(--label-2)}
+.hbtn:active{background:var(--surface-2)}
+
+.hring{position:relative;width:min(72vw,268px,calc(100dvh - 516px));aspect-ratio:1;margin:14px auto 0}
+.hglow{position:absolute;inset:-12%;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(255,150,20,.22) 0%,rgba(255,150,20,.06) 45%,transparent 68%)}
+.hring svg{position:relative;transform:rotate(-90deg);width:100%;height:100%;display:block;overflow:visible}
+.hring .track{stroke:#1b1b1e}
+.hring .bar{stroke:var(--accent);stroke-linecap:round;
+  filter:drop-shadow(0 0 7px rgba(255,140,0,.65));
+  transition:stroke-dashoffset 1.8s cubic-bezier(.33,0,.15,1)}
+.hring .tk{stroke-width:1;stroke-linecap:round}
+.hring .td{stroke:var(--accent);filter:drop-shadow(0 0 2px rgba(255,140,0,.85))}
+.hring .tm{stroke:#5c2420}
+.hring .tw{stroke:#151517}
+.hring .tf{stroke:#232327}
+.hdisc{position:absolute;inset:16%;border-radius:50%;
+  background:radial-gradient(circle at 32% 24%,#2d2d32 0%,#151517 45%,#08080a 80%);
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.10),inset 0 -18px 36px rgba(0,0,0,.75),
+             0 28px 60px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.03)}
+.hmid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:2px;text-align:center;padding:0 16%}
+.hmid .cdiv{font-size:10px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#1a0f00;
+  background:linear-gradient(180deg,#FFC15A,#FF8A00);border-radius:99px;padding:3px 10px;
+  margin-bottom:5px;box-shadow:0 0 12px rgba(255,140,0,.45);white-space:nowrap}
+.hmid .cdiv.ok{background:linear-gradient(180deg,#8DF5A8,#1E9E43);color:#04210d;
+  box-shadow:0 0 12px rgba(48,209,88,.45)}
+.hmid .cdiv.off{background:linear-gradient(180deg,#45454b,#2a2a2e);color:#d8d8dd;box-shadow:none}
+.hmid .cn{font-size:64px;font-weight:800;letter-spacing:-3px;line-height:.95;
+  background:linear-gradient(180deg,#fff 25%,#FFC46B 75%,#FF8A00);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.hmid .cu{font-size:15px;font-weight:600;color:var(--label)}
+.hmid .cd{font-size:12px;color:var(--label-3);margin-top:4px;font-weight:600;white-space:nowrap}
+
+/* týden */
+.hweek{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:20px}
+.hd{display:flex;flex-direction:column;align-items:center;padding:10px 0 9px;border-radius:16px;
+  transition:transform .12s ease}
+.hd:active{transform:scale(.93)}
+.hd.now{background:linear-gradient(180deg,#303034,#1c1c1f);
+  box-shadow:inset 0 0 0 2px #8E8E93,inset 0 3px 0 rgba(255,255,255,.10),
+             0 0 0 4px rgba(142,142,147,.16),0 10px 24px rgba(0,0,0,.7)}
+.hd span{font-size:15px;color:var(--label-2);font-weight:500}
+.hd.now span{color:#fff;font-weight:700}
+.hd.out span{color:#39393e}
+.hdots{display:flex;align-items:center;justify-content:center;height:18px;margin-top:9px}
+.hdots i{width:12px;height:12px;border-radius:50%;box-sizing:border-box;display:flex;
+  align-items:center;justify-content:center;font-style:normal;font-size:9px;font-weight:800;line-height:1}
+.hdots i.pl{box-shadow:inset 0 0 0 1.8px var(--accent)}
+.hdots i.on{width:15px;height:15px;color:#2a1400;
+  background:radial-gradient(circle at 35% 30%,#FFD08A,#FF8A00);
+  box-shadow:0 0 9px rgba(255,140,0,.75)}
+.hdots i.no{width:15px;height:15px;color:#FF453A;background:rgba(255,69,58,.16);
+  box-shadow:inset 0 0 0 1.6px #FF453A}
+.hdots i.we{width:11px;height:2px;border-radius:2px;background:#36363b;box-shadow:none}
+
+/* hlavní akce */
+.hact{margin-top:20px}
+.hact .btn{min-height:62px;border-radius:22px;font-size:20px;font-weight:700;letter-spacing:-.2px;
+  background:linear-gradient(180deg,#FFBE4D 0%,#FF9F0A 45%,#FF8400 100%);color:#000;
+  box-shadow:0 14px 34px rgba(255,132,0,.38),inset 0 1px 0 rgba(255,255,255,.55),
+             inset 0 -4px 0 rgba(0,0,0,.14);
+  transition:transform .12s ease,box-shadow .12s ease}
+.hact .btn:active{transform:translateY(2px) scale(.985);
+  box-shadow:0 6px 16px rgba(255,132,0,.3),inset 0 1px 0 rgba(255,255,255,.45),
+             inset 0 -2px 0 rgba(0,0,0,.14);opacity:1}
+.hbox{display:flex;align-items:center;justify-content:center;gap:9px;min-height:62px;
+  border-radius:22px;font-size:18px;font-weight:700;letter-spacing:-.2px}
+.hbox.done{background:rgba(48,209,88,.14);color:var(--good);
+  box-shadow:inset 0 0 0 1.5px rgba(48,209,88,.3)}
+.hbox.off{background:var(--surface);color:var(--label-2);font-weight:600}
+
+/* tři kroky */
+.hsteps{margin-top:12px;display:flex;flex-direction:column;gap:7px}
+.hstep{display:flex;align-items:center;gap:13px;width:100%;text-align:left;padding:13px 16px;
+  border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.022));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 8px 20px rgba(0,0,0,.4);
+  transition:transform .12s ease}
+.hstep:active{transform:scale(.98)}
+.hstep .tick{flex:0 0 26px;height:26px;border-radius:50%;border:2px solid var(--label-3);
+  display:flex;align-items:center;justify-content:center;transition:all .2s ease}
+.hstep.on .tick{background:var(--good);border-color:var(--good);
+  box-shadow:0 0 10px rgba(48,209,88,.5)}
+.hstep .tick svg{opacity:0;transition:opacity .18s ease}
+.hstep.on .tick svg{opacity:1}
+.hstep .txt{flex:1;font-size:16px;line-height:1.3;min-width:0;word-break:break-word;font-weight:500}
+.hstep.on .txt{color:var(--label-2);text-decoration:line-through;text-decoration-color:var(--label-3)}
+.hstep.mut{opacity:.45;pointer-events:none}
+
+/* řádek s odměnou pod akcí */
+.hchips{display:flex;justify-content:center;gap:10px;margin-top:14px;flex-wrap:wrap}
+.hchips button{font-size:15px;font-weight:600;color:var(--label);padding:11px 18px;border-radius:16px;
+  background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.025));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 8px 20px rgba(0,0,0,.4)}
+.hchips button:active{transform:scale(.96)}
+.hchips button.hi{background:linear-gradient(180deg,#FFBE4D,#FF8A00);color:#000}
+
+/* nástup */
+.hring.intro svg{animation:hsvgIn 1.4s cubic-bezier(.2,.8,.2,1) both}
+.hring.intro .hdisc{animation:hdiscIn 1.2s cubic-bezier(.2,.9,.25,1.15) both}
+.hring.intro .hmid{animation:hmidIn .9s .55s cubic-bezier(.2,.8,.2,1) both}
+.hring.intro .hglow{animation:hglowIn 2.6s .35s ease-out both}
+.hring.intro .bar{transition-duration:2.4s;transition-delay:.45s}
+@keyframes hsvgIn{0%{transform:rotate(-200deg) scale(.8);opacity:0}100%{transform:rotate(-90deg) scale(1);opacity:1}}
+@keyframes hdiscIn{0%{transform:scale(.55);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes hmidIn{0%{transform:translateY(14px);opacity:0;filter:blur(6px)}100%{transform:none;opacity:1;filter:none}}
+@keyframes hglowIn{0%{opacity:0;transform:scale(.6)}60%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:scale(1)}}
+
+/* lišta jen s ikonami */
+nav button span{display:none}
+nav svg{width:24px;height:24px}
+
+/* splněné bublinky svítí */
+.bub.done{box-shadow:0 0 10px rgba(255,140,0,.45)}
+.bub.miss{box-shadow:inset 0 0 0 1.5px rgba(255,69,58,.45);color:#FF6B61}
+
 </style>
 </head>
 <body>
@@ -493,6 +616,8 @@ var IC={
   grid:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none"><circle cx="7" cy="7" r="2.6" stroke="currentColor" stroke-width="1.7"/><circle cx="17" cy="7" r="2.6" stroke="currentColor" stroke-width="1.7"/><circle cx="7" cy="17" r="2.6" stroke="currentColor" stroke-width="1.7"/><circle cx="17" cy="17" r="2.6" stroke="currentColor" stroke-width="1.7"/></svg>',
   star:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8L12 3.5z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>',
   hist:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none"><rect x="3.2" y="4.2" width="17.6" height="4.4" rx="1.6" stroke="currentColor" stroke-width="1.7"/><path d="M5 8.6v9.6a2 2 0 002 2h10a2 2 0 002-2V8.6" stroke="currentColor" stroke-width="1.7"/><path d="M9.8 12.6h4.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>',
+  spark:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l1.9 4.6 4.6 1.9-4.6 1.9L12 16.5l-1.9-4.6L5.5 10l4.6-1.9L12 3.5z"/></svg>',
+  checkG:'<svg width="17" height="17" viewBox="0 0 15 15" fill="none"><path d="M3 8l3.2 3.2L12 4.6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   bulb:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M12 3.2a6 6 0 00-3.5 10.9c.5.4.9 1 .9 1.7v.3h5.2v-.3c0-.7.4-1.3.9-1.7A6 6 0 0012 3.2z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.9 18.5h4.2M10.8 20.9h2.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>'
 };
 
@@ -697,7 +822,7 @@ function shell(inner,tab){
     '</nav>';
 }
 function tabBtn(id,label,icon,cur){
-  return '<button data-tab="'+id+'" class="'+(cur===id?"on":"")+'">'+icon+'<span>'+label+'</span></button>';
+  return '<button data-tab="'+id+'" aria-label="'+label+'" class="'+(cur===id?"on":"")+'">'+icon+'</button>';
 }
 
 /* ---- Dnes ---- */
@@ -708,57 +833,64 @@ function viewDnes(){
   var rec=readRec(cur), we=isWeekend(cur), d=dateOfDay(cur);
   var tot=activeTotal(), done=doneCount();
   var pct=tot?done/tot:0;
+  var ticked=rec.acts.filter(Boolean).length;
   var h='';
 
+  /* hlavička */
+  h+='<div class="hhead"><div class="ht">'+
+     '<div class="hdate">'+humanDate(d).replace(/^./,function(c){return c.toUpperCase();})+'</div>'+
+     '<div class="hsub">Den '+cur+' z 90 · zbývá '+nPl(90-cur+1,"den","dny","dní")+'</div>'+
+     '</div><button class="hbtn" data-act="why" aria-label="Proč to dělám">'+IC.spark+'</button></div>';
+
+  /* prstenec */
+  var pill = we ? '<span class="cdiv off">Víkend</span>'
+           : rec.done ? '<span class="cdiv ok">Den '+cur+' hotový</span>'
+           : '<span class="cdiv">Den '+cur+' z 90</span>';
+  var cap  = we ? 'volno · '+(d.getDay()===6?'zpátky v pondělí':'zpátky zítra')
+           : 'z '+tot+' · série '+streak();
+  h+=heroRing(pct, pill+
+      '<span class="cn">'+done+'</span>'+
+      '<span class="cu">'+nPl(done,"splněný den","splněné dny","splněných dní")+'</span>'+
+      '<span class="cd">'+cap+'</span>', true);
+
+  /* týden */
+  h+=heroWeek();
+
+  /* hlavní akce */
+  h+='<div class="hact">';
   if(we){
-    h+='<h1>Volno</h1>';
-    h+='<p class="sub">'+humanDate(d)+' &nbsp;·&nbsp; den '+cur+' z 90</p>';
+    h+='<div class="hbox off">Dnes je volno</div>';
+  }else if(rec.done){
+    h+='<div class="hbox done">'+IC.checkG+' Den '+cur+' hotový</div>';
   }else{
-    h+='<h1>Den '+cur+'</h1>';
-    h+='<p class="sub">'+humanDate(d)+' &nbsp;·&nbsp; zbývá '+nPl(90-cur+1,"den","dny","dní")+'</p>';
+    h+='<button class="btn" data-act="allday">'+
+       (ticked?'Dokončit den':'Mám hotovo')+'</button>';
   }
+  h+='</div>';
 
-  h+='<div class="hero">'+ring(pct,done,"z "+tot+" dní")+
-     '<div class="herotxt">'+
-       '<span class="big">'+nPl(streak(),"den","dny","dní")+' v řadě</span>'+
-       '<span class="small">Nejdelší série '+bestStreak()+' · Zmeškáno '+missed()+'</span>'+
-       (we?'<span style="display:inline-block;margin-top:9px" class="badge grey">Víkend</span>':'')+
-     '</div></div>';
+  /* tři kroky */
+  h+='<div class="hsteps">'+DB.setup.acts.map(function(a,ix){
+    return '<button class="hstep'+(rec.acts[ix]?" on":"")+(we?" mut":"")+
+      '" data-act="tog" data-i="'+ix+'">'+
+      '<span class="tick">'+IC.check+'</span><span class="txt">'+esc(a)+'</span></button>';
+  }).join("")+'</div>';
 
-  if(we){
-    h+='<div class="card" style="margin-top:20px"><p class="kicker">Dnes nic neodškrtáváš</p>'+
-       '<p class="body">Víkendy jsou z výzvy vynechané automaticky. Sérii ti to nepřeruší a mezi zmeškané dny se to nepočítá. Pokračuješ '+
-       (d.getDay()===6?'v pondělí.':'zítra.')+'</p></div>';
-    h+='<h2>Na co se chystáš</h2><div class="list">'+
-       DB.setup.acts.map(function(a,ix){
-         return '<div class="item"><div class="actnum">'+(ix+1)+'</div><div class="lead"><b>'+esc(a)+'</b></div></div>';
-       }).join("")+'</div>';
-  }else{
-    h+='<h2>Dnešní tři kroky</h2>';
-    h+=DB.setup.acts.map(function(a,ix){
-      return '<button class="act'+(rec.acts[ix]?" on":"")+'" data-act="tog" data-i="'+ix+'">'+
-        '<span class="tick">'+IC.check+'</span><span class="txt">'+esc(a)+'</span></button>';
-    }).join("");
-    if(rec.done){
-      h+='<div class="card" style="margin-top:12px;background:rgba(48,209,88,.12)">'+
-         '<p class="body" style="color:var(--good)">Den '+cur+' je odškrtnutý. Hotovo.</p></div>';
-    }
-  }
-
+  /* odměna */
   var pend=pendingRewards();
+  h+='<div class="hchips">';
   if(pend.length){
-    h+='<h2>Máš nárok na odměnu</h2><div class="list">'+
-      pend.map(function(r){
-        return '<div class="item"><div class="lead"><b>'+r.t+' · '+r.s+'</b><span>'+esc(r.txt)+'</span></div>'+
-          '<button class="badge" data-act="claim" data-id="'+r.id+'">Vyzvednout</button></div>';
-      }).join("")+'</div>';
+    h+='<button class="hi" data-act="claim" data-id="'+pend[0].id+'">'+esc(pend[0].t)+' · vyzvednout</button>';
   }else{
-    h+='<h2>Nejbližší odměna</h2>'+nextRewardCard();
+    h+='<button data-act="tabvize">'+esc(nextRewardLabel())+'</button>';
   }
+  h+='</div>';
 
-  h+='<h2>Proč to dělám</h2><div class="card"><p class="body">'+esc(DB.setup.why)+'</p></div>';
-  h+='<p class="note">Přečti si to znovu ve dni, kdy se ti nebude chtít. Kvůli tomu jsi to psal.</p>';
   return h;
+}
+function nextRewardLabel(){
+  var cur=Math.min(currentDay(),90), w=Math.ceil(cur/7), left=weekLeft(w);
+  return left<=0 ? "Týden splněný · odměna čeká"
+                 : "Do odměny "+nPl(left,"den","dny","dní");
 }
 function nextRewardCard(){
   var cur=Math.min(currentDay(),90);
@@ -795,6 +927,7 @@ function viewProgres(){
         continue;
       }
       if(isDone(n)) c+=" done";
+      else if(n<cur) c+=" miss";
       if(n===cur) c+=" today";
       if(n>cur) c+=" future";
       h+='<button class="'+c+'" data-act="bub" data-n="'+n+'">'+n+'</button>';
@@ -805,6 +938,7 @@ function viewProgres(){
   h+='<div class="legend">'+
      '<span><i style="background:var(--accent)"></i>splněno</span>'+
      '<span><i style="background:var(--surface)"></i>zbývá</span>'+
+     '<span><i style="box-shadow:inset 0 0 0 1.5px rgba(255,69,58,.5)"></i>zmeškáno</span>'+
      '<span><i class="rest" style="box-shadow:inset 0 0 0 1px var(--hairline);opacity:.6"></i>víkend, volno</span>'+
      '<span><i style="background:var(--surface);box-shadow:0 0 0 2px #fff"></i>dnes</span>'+
      '</div>';
@@ -916,6 +1050,57 @@ function viewNapady(){
 
   h+='<p class="note">Až tuhle výzvu uzavřeš, průvodce začne nanovo — nápady tu zůstanou.</p>';
   return h;
+}
+
+/* ---- hero prstenec ---- */
+/* 90 rysek kolem dokola, jedna za kazdy den vyzvy. */
+function heroTicks(){
+  var out="",i,a,x1,y1,x2,y2,c,cur=currentDay();
+  for(i=1;i<=90;i++){
+    a=(i-1)*4*Math.PI/180;
+    x1=50+38.6*Math.cos(a); y1=50+38.6*Math.sin(a);
+    x2=50+41.0*Math.cos(a); y2=50+41.0*Math.sin(a);
+    c = isWeekend(i) ? "tw" : (isDone(i) ? "td" : (i<cur ? "tm" : "tf"));
+    out+='<line class="tk '+c+'" x1="'+x1.toFixed(2)+'" y1="'+y1.toFixed(2)+
+         '" x2="'+x2.toFixed(2)+'" y2="'+y2.toFixed(2)+'"/>';
+  }
+  return out;
+}
+function heroRing(pct,inner,withTicks){
+  var R=46, C=2*Math.PI*R, off=C*(1-Math.max(0,Math.min(1,pct)));
+  return '<div class="hring intro"><div class="hglow"></div>'+
+    '<svg viewBox="0 0 100 100">'+
+      '<circle class="track" cx="50" cy="50" r="'+R+'" fill="none" stroke-width="4.6"/>'+
+      '<circle class="bar" cx="50" cy="50" r="'+R+'" fill="none" stroke-width="4.6"'+
+      ' stroke-dasharray="'+C.toFixed(2)+'" stroke-dashoffset="'+off.toFixed(2)+'"/>'+
+      (withTicks?heroTicks():'')+
+    '</svg><div class="hdisc"></div><div class="hmid">'+inner+'</div></div>';
+}
+
+/* Pondeli az nedele aktualniho tydne, namapovane na dny vyzvy. */
+var DZ=["po","út","st","čt","pá","so","ne"];
+function heroWeek(){
+  var today=parseISO(iso(new Date()));
+  var sh=(today.getDay()+6)%7;                 /* 0 = pondeli */
+  var mon=new Date(today); mon.setDate(mon.getDate()-sh);
+  var start=parseISO(DB.startDate), cur=currentDay(), h='', i;
+  for(i=0;i<7;i++){
+    var d=new Date(mon); d.setDate(d.getDate()+i);
+    var n=Math.round((d-start)/86400000)+1;
+    var out=(n<1||n>90), cls="hd"+(n===cur?" now":"")+(out?" out":"");
+    var dot='';
+    if(!out){
+      if(isWeekend(n)) dot='<i class="we"></i>';
+      else if(isDone(n)) dot='<i class="on">✓</i>';
+      else if(n<cur) dot='<i class="no">✕</i>';
+      else dot='<i class="pl"></i>';
+    }
+    h+= out
+      ? '<div class="'+cls+'"><span>'+DZ[i]+'</span><div class="hdots"></div></div>'
+      : '<button class="'+cls+'" data-act="bub" data-n="'+n+'"><span>'+DZ[i]+
+        '</span><div class="hdots">'+dot+'</div></button>';
+  }
+  return '<div class="hweek">'+h+'</div>';
 }
 
 /* ---- Historie ---- */
@@ -1180,6 +1365,23 @@ function onAct(a,el){
   var cur=currentDay();
 
   if(a==="tab"){ DB.tab=el.getAttribute("data-tab"); DB.histOpen=null; DB.ideaDel=null; saveNow(); render(); return; }
+
+  if(a==="allday"){
+    if(isWeekend(cur)) return;
+    var r0=dayRec(cur), was=r0.done;
+    r0.acts=[true,true,true]; r0.done=true;
+    saveNow(); render();
+    if(!was) afterDayDone(cur);
+    return;
+  }
+  if(a==="why"){
+    openSheet('<h3 style="margin-bottom:10px">Proč to dělám</h3>'+
+      '<div class="card"><p class="body">'+esc(DB.setup.why)+'</p></div>'+
+      '<div class="card"><p class="kicker">Cíl na 90 dní</p><p class="body">'+esc(DB.setup.goal)+'</p></div>'+
+      '<button class="btn quiet" data-act="close">Zavřít</button>');
+    return;
+  }
+  if(a==="tabvize"){ DB.tab="vize"; DB.histOpen=null; saveNow(); render(); return; }
 
   if(a==="tog"){
     if(isWeekend(cur)) return;

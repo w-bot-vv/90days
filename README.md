@@ -8,7 +8,7 @@ Před spuštěním projdeš sedm otázek: cíl na 90 dní, důvod, proč to doko
 
 Pak máš pět obrazovek:
 
-- **Dnes** — tři aktivity k odškrtnutí, prstenec s postupem, série dnů v řadě a připomínka toho, proč jsi začal. Když odškrtneš všechny tři, den se uzavře.
+- **Dnes** — svítící prstenec s postupem a 90 ryskami po obvodu, jedna za každý den výzvy: rozsvícené jsou splněné, tlumené zbývající, červené zmeškané. Uprostřed je počet splněných dní, nad ním štítek s číslem dne. Pod prstencem týdenní pás po–ne se stavem každého dne, velké tlačítko **Mám hotovo** (odškrtne všechny tři kroky najednou) a pod ním tři kroky k samostatnému odškrtnutí. O víkendu se místo tlačítka ukáže *Dnes je volno* a kroky se ztlumí. Vpravo nahoře je tlačítko, které vyvolá tvoje „proč".
 - **Progres** — 90 bublinek ve třech měsíčních blocích. Ťuknutím den odškrtneš nebo odškrtnutí zrušíš. Budoucí dny jsou zamčené, víkendové bublinky jsou přeškrtnuté a nejdou odškrtnout.
 - **Vize** — všechny odpovědi z úvodu, stav plnění odměn a záloha dat. Cokoli se dá dodatečně přepsat.
 - **Nápady** — fronta vizí na další výzvy. Nápad přidáš z pole nahoře (nebo Enterem), odškrtnutý se přeškrtne a odsune dolů, smazání se ptá na potvrzení. Nápady přežijí uzavření výzvy, takže máš z čeho vybírat, až budeš zakládat další. Dostaneš se k nim i z úvodní obrazovky mezi výzvami.
@@ -81,3 +81,7 @@ Značka je prstenec postupu z obrazovky Dnes, uzavřený na 90 %, a v něm čís
 Barvy: Tiffany blue (`#0ABAB5`) s přechodem do `#7FF0E7` nahoře a `#067F7C` dole, aby značka nebyla plochá. Pozadí je černé s nepatrným tmavě zeleným nádechem uprostřed, takže ikona na tmavé ploše nesplyne s pozadím. Číslice jsou Poppins Bold.
 
 Kreslí se vektorově v SVG (`icon-source/`) a rasterizuje přes Chromium, ne jako text v obrázku. Velikosti 180, 192, 512 a 1024 px, k tomu `icon-512-maskable.png` se značkou zmenšenou do bezpečné zóny pro kulatou masku na Androidu a `favicon-64.png` s mírně zvětšenou značkou, protože favicon se nemaskuje. Ověřeno pod iOS squircle i kruhovou maskou a čitelné až do 54 px.
+
+## Vzhled
+
+Appka sdílí vizuální jazyk s gym appkou: černé pozadí, oranžový akcent, hlavní obrazovka postavená na svítícím prstenci s tmavým kotoučem uprostřed a číslem v přechodu z bílé do oranžové. Hlavní akce je velké tlačítko s oranžovým přesvitem, vedlejší volby jsou tmavé pilulky. Spodní lišta má jen ikony, bez popisků. Prstenec se při otevření obrazovky natočí a dokreslí.
